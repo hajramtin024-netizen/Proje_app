@@ -1,0 +1,12 @@
+name: chatroom_mobile
+description: ChatRoom scaffold
+publish_to: 'none'
+version: 0.0.1
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^0.13.5
+  flutter_secure_storage: ^8.0.0
+  cupertino_icons: ^1.0.2
